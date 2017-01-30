@@ -3,4 +3,4 @@
 2. 支持函数(function) 0/1
 3. 支持数组/结构体(array/struct) 0/1
 4. 支持包和导入(package/import) 0/1
-5. 支持函数式编程(functional programming)
+5. 支持函数式编程(functional programming) 0/1
